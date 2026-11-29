@@ -41,8 +41,3 @@ verifiers or a critic step, a natural next experiment.
   run in this demo, so try it with your own key and expect to adjust the prompt.
 - No sandboxing, concurrency control inside a run, or timeouts yet.
 
-## Ideas to extend (good talking points)
-1. Run the same suite with real Gemini and compare against the scripted baseline.
-2. Add a model-graded rubric for open-ended tasks and measure grader agreement.
-3. Add a critic step to catch `wrong_answer` failures, and gate on cost as well as quality.
-4. Add trace replay and run-to-run diffing.
